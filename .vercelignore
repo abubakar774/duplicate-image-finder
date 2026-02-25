@@ -1,0 +1,18 @@
+# Uploads directory (serverless doesn't need this)
+uploads/
+
+# Test images
+test_images/
+*.test.jpg
+*.test.png
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Development artifacts
+brain/
+.gemini/
+
+# Local environment
+.env.local
